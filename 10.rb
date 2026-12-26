@@ -2,7 +2,6 @@
 
 input = File.read('10.input')
 
-
 lengths = input.strip.split(',').map(&:to_i)
 
 def knot_hash(lengths, rounds = 1)
